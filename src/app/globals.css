@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #15171c;
+  --bg-panel: #1c1f26;
+  --line: #2c303a;
+  --signal: #ff6a3d;
+  --signal-dim: #ff6a3d33;
+  --good: #5fd685;
+  --ink: #eceef2;
+  --ink-dim: #9aa0ad;
+  --font-display: "Avenir Next", "Helvetica Neue", system-ui, sans-serif;
+  --font-mono: "SF Mono", "Roboto Mono", "Courier New", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: var(--signal);
+  color: #15171c;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
